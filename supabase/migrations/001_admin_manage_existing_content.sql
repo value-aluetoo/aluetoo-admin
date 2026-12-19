@@ -1,5 +1,4 @@
--- Aluetoo Admin: permissions for the content tables already present in this project.
--- This migration does not create, rename, or delete tables.
+
 DROP POLICY IF EXISTS "admin_manage_announcements" ON public.announcements;
 CREATE POLICY "admin_manage_announcements"
 ON public.announcements
